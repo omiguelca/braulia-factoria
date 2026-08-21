@@ -23,12 +23,9 @@ se debe dividir en:
     * alta
   * secundaria
 * juegos didacticos
-  * kinder  
-  * primaria
-    * baja
-    * media
-    * alta
-  * secundaria
+  * memoria
+  * destreza
+  * dibujo
 * herramientas docentes
   * utilidades de aula
   * actividades interactivas
