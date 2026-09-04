@@ -1,6 +1,6 @@
 # braulia-factoria
 
-**Braulia Factoría** es el repositorio central de recursos, componentes interactivos y estructuras modulares para el ecosistema educativo Braulia. Este espacio reúne herramientas de gestión de aula, dinámicas digitales lúdicas y plantillas pedagógicas diseñadas para ser agnósticas a la plataforma, facilitando su integración en entornos virtuales de aprendizaje (LMS), aplicaciones web independientes o uso directo en el salón de clases.
+**Braulia Factoría** es el repositorio central de recursos, componentes interactivos (artefactos) para el ecosistema educativo Braulia. Este espacio reúne herramientas de gestión de aula, dinámicas digitales lúdicas y plantillas pedagógicas, diseñadas para ser agnósticas, facilitando su integración en entornos virtuales de aprendizaje (LMS), aplicaciones web independientes o uso directo en el salón de clases.
 
 ---
 
